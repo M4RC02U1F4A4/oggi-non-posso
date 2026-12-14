@@ -3,8 +3,8 @@ module github.com/M4RC02U1F4A4/oggi-non-posso/backend
 go 1.27.0
 
 require (
-	golang.org/x/text v0.44.0
-	modernc.org/sqlite v1.63.0
+	golang.org/x/text v0.45.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
